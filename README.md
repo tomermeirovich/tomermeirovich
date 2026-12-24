@@ -1,5 +1,5 @@
 # 💫 About Me:
-Fintech entrepreneur & Python developer. Building PortfolioIQ, an AI-powered portfolio management & rebalancing. Passionate about clean code, and scalable apps.
+Fintech entrepreneur & Full Stack developer.  Passionate about clean code, and scalable apps.
 
 
 # 💻 Tech Stack:
